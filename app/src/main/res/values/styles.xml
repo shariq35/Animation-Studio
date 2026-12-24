@@ -1,0 +1,18 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.AnimationStudio"
+        parent="Theme.MaterialComponents.DayNight.NoActionBar">
+
+        <item name="colorPrimary">#172B4D</item>
+        <item name="colorPrimaryVariant">#101D35</item>
+        <item name="colorSecondary">#00BFA5</item>
+        <item name="android:statusBarColor">#101D35</item>
+        <item name="android:navigationBarColor">#101D35</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">#101D35</item>
+
+    </style>
+
+</resources>
