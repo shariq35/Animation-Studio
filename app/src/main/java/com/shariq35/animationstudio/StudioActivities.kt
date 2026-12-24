@@ -18,13 +18,77 @@ class TemplatesActivity : AppCompatActivity() {
     }
 }
 
+
 class ThreeDActivity : AppCompatActivity() {
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_3d)
+
+        val character = findViewById<TextView>(
+            R.id.txt3DPreview
+        )
+
+        val characters = listOf("🧍", "🧑", "🦸", "🤖", "🐻")
+        var characterIndex = 0
+        var backgroundIndex = 0
+
+        findViewById<Button>(R.id.btnAddCharacter).setOnClickListener {
+            characterIndex = (characterIndex + 1) % characters.size
+            character.text = characters[characterIndex]
+        }
+
+        findViewById<Button>(R.id.btnAnimateCharacter).setOnClickListener {
+            character.animate().cancel()
+            character.translationX = 0f
+            character.rotation = 0f
+
+            character.animate()
+                .translationX(100f)
+                .rotation(15f)
+                .setDuration(1000)
+                .withEndAction {
+                    character.animate()
+                        .translationX(-100f)
+                        .rotation(-15f)
+                        .setDuration(1000)
+                        .withEndAction {
+                            character.animate()
+                                .translationX(0f)
+                                .rotation(0f)
+                                .setDuration(500)
+                                .start()
+                        }
+                        .start()
+                }
+                .start()
+        }
+
+        findViewById<Button>(R.id.btn3DBackground).setOnClickListener {
+            val colors = listOf(
+                0xFF263F65.toInt(),
+                0xFF397D78.toInt(),
+                0xFF704A8E.toInt(),
+                0xFF9A633B.toInt()
+            )
+
+            backgroundIndex = (backgroundIndex + 1) % colors.size
+            character.parent.let {
+                (it as android.view.View).setBackgroundColor(
+                    colors[backgroundIndex]
+                )
+            }
+        }
+
+        findViewById<Button>(R.id.btnRender3D).setOnClickListener {
+            android.widget.Toast.makeText(
+                this,
+                "असली 3D Model और MP4 Renderer अगली स्टेज में जोड़ेंगे",
+                android.widget.Toast.LENGTH_LONG
+            ).show()
+        }
     }
 }
-
 
 class MotionActivity : AppCompatActivity() {
 
