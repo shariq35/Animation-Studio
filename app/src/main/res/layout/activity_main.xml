@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#101D35"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🎬 Animation Studio"
+            android:textColor="#FFFFFF"
+            android:textSize="27sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Create Your Own Cartoon World"
+            android:textColor="#B8C7DC"
+            android:textSize="14sp" />
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="175dp"
+            android:layout_marginTop="22dp"
+            android:background="#263F65"
+            android:contentDescription="Animation Preview"
+            android:scaleType="centerCrop" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Create Animation"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnCreate"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:layout_marginTop="12dp"
+            android:text="🎬 One Click Animation" />
+
+        <Button
+            android:id="@+id/btn3D"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="🧍 3D Cartoon Studio" />
+
+        <Button
+            android:id="@+id/btnCloud"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="☁️ Cloud Effects" />
+
+        <Button
+            android:id="@+id/btnPhoto"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="🖼️ Photo Animation" />
+
+        <Button
+            android:id="@+id/btnText"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="✍️ Text Animation" />
+
+        <Button
+            android:id="@+id/btnVideos"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="📁 My Videos" />
+
+        <TextView
+            android:id="@+id/txtWebsite"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:gravity="center"
+            android:text="Made by Shariq35\nhttps://shariq35.github.io"
+            android:textColor="#65D6C0"
+            android:textSize="14sp"
+            android:padding="12dp" />
+
+    </LinearLayout>
+</ScrollView>
