@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#101D35"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🎞️ Motion Studio"
+            android:textColor="#FFFFFF"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="15dp" />
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="280dp"
+            android:layout_marginTop="15dp"
+            android:background="#263F65">
+
+            <TextView
+                android:id="@+id/txtMotionCanvas"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="🎬 Animation Preview"
+                android:textColor="#FFFFFF"
+                android:textSize="22sp"
+                android:gravity="center" />
+
+        </FrameLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Motion Controls"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="22dp" />
+
+        <Button
+            android:id="@+id/btnMoveLeft"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="⬅️ Move Left / Right" />
+
+        <Button
+            android:id="@+id/btnMoveUp"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="⬆️ Move Up / Down" />
+
+        <Button
+            android:id="@+id/btnCameraZoom"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="🔍 Camera Zoom" />
+
+        <Button
+            android:id="@+id/btnCameraRotate"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="🔄 Camera Rotate" />
+
+        <Button
+            android:id="@+id/btnTimeline"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="⏱️ Motion Timeline" />
+
+        <Button
+            android:id="@+id/btnPreviewMotion"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="▶️ Preview Animation" />
+
+        <Button
+            android:id="@+id/btnExportMotion"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="📽️ Export 9:16 MP4" />
+
+    </LinearLayout>
+</ScrollView>
