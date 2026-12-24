@@ -1,8 +1,8 @@
 package com.shariq35.animationstudio
 
-import android.os.Bundle
 import android.content.Intent
 import android.net.Uri
+import android.os.Bundle
 import android.widget.Button
 import android.widget.TextView
 import android.widget.Toast
@@ -15,27 +15,27 @@ class MainActivity : AppCompatActivity() {
         setContentView(R.layout.activity_main)
 
         findViewById<Button>(R.id.btnCreate).setOnClickListener {
-            showMessage("One Click Animation जल्द तैयार होगा")
+            openScreen(TemplatesActivity::class.java)
         }
 
         findViewById<Button>(R.id.btn3D).setOnClickListener {
-            showMessage("3D Cartoon Studio जल्द तैयार होगा")
+            openScreen(ThreeDActivity::class.java)
         }
 
         findViewById<Button>(R.id.btnCloud).setOnClickListener {
-            showMessage("Cloud Effects जल्द तैयार होंगे")
+            openScreen(MotionActivity::class.java)
         }
 
         findViewById<Button>(R.id.btnPhoto).setOnClickListener {
-            showMessage("Photo Animation जल्द तैयार होगा")
+            openScreen(PhotoActivity::class.java)
         }
 
         findViewById<Button>(R.id.btnText).setOnClickListener {
-            showMessage("Text Animation जल्द तैयार होगा")
+            openScreen(TextActivity::class.java)
         }
 
         findViewById<Button>(R.id.btnVideos).setOnClickListener {
-            showMessage("आपके वीडियो यहाँ दिखाई देंगे")
+            openScreen(VideosActivity::class.java)
         }
 
         findViewById<TextView>(R.id.txtWebsite).setOnClickListener {
@@ -47,7 +47,7 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
-    private fun showMessage(message: String) {
-        Toast.makeText(this, message, Toast.LENGTH_SHORT).show()
+    private fun openScreen(screen: Class<*>) {
+        startActivity(Intent(this, screen))
     }
 }
