@@ -23,16 +23,17 @@
 
         <FrameLayout
             android:layout_width="match_parent"
-            android:layout_height="260dp"
+            android:layout_height="300dp"
             android:layout_marginTop="18dp"
             android:background="#263F65">
 
             <TextView
+                android:id="@+id/txt3DPreview"
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
-                android:text="3D Cartoon Preview"
+                android:text="🧍"
                 android:textColor="#FFFFFF"
-                android:textSize="20sp"
+                android:textSize="100sp"
                 android:gravity="center" />
 
         </FrameLayout>
