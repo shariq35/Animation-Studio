@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#101D35"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="✍️ Text Motion Studio"
+            android:textColor="#FFFFFF"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="15dp" />
+
+        <EditText
+            android:id="@+id/editMotionText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="अपना टेक्स्ट यहाँ लिखें"
+            android:textColor="#FFFFFF"
+            android:hintTextColor="#B8C7DC"
+            android:backgroundTint="#00BFA5"
+            android:padding="15dp"
+            android:singleLine="false" />
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:layout_marginTop="18dp"
+            android:background="#263F65">
+
+            <TextView
+                android:id="@+id/txtMotionPreview"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="Your Text Preview"
+                android:textColor="#FFFFFF"
+                android:textSize="25sp"
+                android:gravity="center" />
+
+        </FrameLayout>
+
+        <Button
+            android:id="@+id/btnTextStyle"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="18dp"
+            android:text="🎨 Text Style" />
+
+        <Button
+            android:id="@+id/btnTextMove"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="➡️ Moving Text" />
+
+        <Button
+            android:id="@+id/btnTextZoom"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="🔍 Text Zoom Motion" />
+
+        <Button
+            android:id="@+id/btnTextAnimation"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="✨ Text Animation" />
+
+        <Button
+            android:id="@+id/btnExportText"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="📽️ Export MP4 Video" />
+
+    </LinearLayout>
+</ScrollView>
