@@ -121,10 +121,104 @@ class PhotoActivity : AppCompatActivity() {
     }
 }
 
+
 class TextActivity : AppCompatActivity() {
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_text)
+
+        val input = findViewById<android.widget.EditText>(
+            R.id.editMotionText
+        )
+
+        val preview = findViewById<TextView>(
+            R.id.txtMotionPreview
+        )
+
+        findViewById<Button>(R.id.btnTextStyle).setOnClickListener {
+            val colors = listOf(
+                android.graphics.Color.WHITE,
+                android.graphics.Color.YELLOW,
+                android.graphics.Color.CYAN,
+                android.graphics.Color.MAGENTA
+            )
+
+            val next = (preview.tag as? Int ?: 0) % colors.size
+            preview.setTextColor(colors[next])
+            preview.tag = next + 1
+        }
+
+        findViewById<Button>(R.id.btnTextMove).setOnClickListener {
+            updateText(input, preview)
+
+            preview.animate()
+                .translationX(70f)
+                .setDuration(1200)
+                .withEndAction {
+                    preview.animate()
+                        .translationX(-70f)
+                        .setDuration(1200)
+                        .start()
+                }
+                .start()
+        }
+
+        findViewById<Button>(R.id.btnTextZoom).setOnClickListener {
+            updateText(input, preview)
+
+            preview.animate()
+                .scaleX(1.5f)
+                .scaleY(1.5f)
+                .setDuration(1000)
+                .withEndAction {
+                    preview.animate()
+                        .scaleX(1f)
+                        .scaleY(1f)
+                        .setDuration(1000)
+                        .start()
+                }
+                .start()
+        }
+
+        findViewById<Button>(R.id.btnTextAnimation).setOnClickListener {
+            updateText(input, preview)
+
+            preview.alpha = 0f
+            preview.rotation = -15f
+
+            preview.animate()
+                .alpha(1f)
+                .rotation(0f)
+                .setDuration(1500)
+                .start()
+        }
+
+        findViewById<Button>(R.id.btnExportText).setOnClickListener {
+            Toast.makeText(
+                this,
+                "MP4 Export Engine अगली स्टेज में बनेगा",
+                Toast.LENGTH_LONG
+            ).show()
+        }
+    }
+
+    private fun updateText(
+        input: android.widget.EditText,
+        preview: TextView
+    ) {
+        val message = input.text.toString().trim()
+
+        if (message.isEmpty()) {
+            Toast.makeText(
+                this,
+                "पहले अपना टेक्स्ट लिखें",
+                Toast.LENGTH_SHORT
+            ).show()
+            return
+        }
+
+        preview.text = message
     }
 }
 
