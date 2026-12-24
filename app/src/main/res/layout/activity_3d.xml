@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#101D35"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🧍 3D Cartoon Studio"
+            android:textColor="#FFFFFF"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="15dp" />
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="260dp"
+            android:layout_marginTop="18dp"
+            android:background="#263F65">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="3D Cartoon Preview"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp"
+                android:gravity="center" />
+
+        </FrameLayout>
+
+        <Button
+            android:id="@+id/btnAddCharacter"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="20dp"
+            android:text="➕ Add Cartoon Character" />
+
+        <Button
+            android:id="@+id/btnAnimateCharacter"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="🎬 Animate Character" />
+
+        <Button
+            android:id="@+id/btn3DBackground"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="🌄 Change Background" />
+
+        <Button
+            android:id="@+id/btnRender3D"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="📽️ Create 3D Video" />
+
+    </LinearLayout>
+</ScrollView>
