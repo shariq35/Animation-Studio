@@ -27,7 +27,7 @@
             android:layout_height="wrap_content"
             android:hint="अपना टेक्स्ट यहाँ लिखें"
             android:textColor="#FFFFFF"
-            android:hintTextColor="#B8C7DC"
+            android:textColorHint="#B8C7DC"
             android:backgroundTint="#00BFA5"
             android:padding="15dp"
             android:singleLine="false" />
