@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#101D35"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🎞️ Photo Motion Studio"
+            android:textColor="#FFFFFF"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="15dp" />
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="280dp"
+            android:layout_marginTop="15dp"
+            android:background="#263F65">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="🖼️ Your Photo Preview"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp"
+                android:gravity="center" />
+
+        </FrameLayout>
+
+        <Button
+            android:id="@+id/btnSelectPhoto"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="18dp"
+            android:text="📷 Select Photo" />
+
+        <Button
+            android:id="@+id/btnPhotoMotion"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="🎬 Photo Motion" />
+
+        <Button
+            android:id="@+id/btnCameraMotion"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="📹 Camera Movement" />
+
+        <Button
+            android:id="@+id/btnZoomMotion"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="🔍 Zoom In / Zoom Out" />
+
+        <Button
+            android:id="@+id/btnParallax"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="🌄 2.5D Parallax Motion" />
+
+        <Button
+            android:id="@+id/btnExportPhoto"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="📽️ Export MP4 Video" />
+
+    </LinearLayout>
+</ScrollView>
