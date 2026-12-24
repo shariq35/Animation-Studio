@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Animation Studio</string>
+    <string name="website_name">Shariq35</string>
+    <string name="website_url">https://shariq35.github.io</string>
+    <string name="create_animation">Create Animation</string>
+    <string name="cartoon_studio">3D Cartoon Studio</string>
+    <string name="cloud_effects">Cloud Effects</string>
+    <string name="photo_animation">Photo Animation</string>
+    <string name="text_animation">Text Animation</string>
+    <string name="my_videos">My Videos</string>
+</resources>
