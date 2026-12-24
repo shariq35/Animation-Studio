@@ -25,12 +25,112 @@ class ThreeDActivity : AppCompatActivity() {
     }
 }
 
+
 class MotionActivity : AppCompatActivity() {
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_motion)
+
+        val canvas = findViewById<TextView>(
+            R.id.txtMotionCanvas
+        )
+
+        findViewById<Button>(R.id.btnMoveLeft).setOnClickListener {
+            canvas.animate()
+                .translationX(100f)
+                .setDuration(1200)
+                .withEndAction {
+                    canvas.animate()
+                        .translationX(-100f)
+                        .setDuration(1200)
+                        .start()
+                }
+                .start()
+        }
+
+        findViewById<Button>(R.id.btnMoveUp).setOnClickListener {
+            canvas.animate()
+                .translationY(-70f)
+                .setDuration(1200)
+                .withEndAction {
+                    canvas.animate()
+                        .translationY(70f)
+                        .setDuration(1200)
+                        .start()
+                }
+                .start()
+        }
+
+        findViewById<Button>(R.id.btnCameraZoom).setOnClickListener {
+            canvas.animate()
+                .scaleX(1.5f)
+                .scaleY(1.5f)
+                .setDuration(1500)
+                .withEndAction {
+                    canvas.animate()
+                        .scaleX(1f)
+                        .scaleY(1f)
+                        .setDuration(1500)
+                        .start()
+                }
+                .start()
+        }
+
+        findViewById<Button>(R.id.btnCameraRotate).setOnClickListener {
+            canvas.animate()
+                .rotation(360f)
+                .setDuration(2000)
+                .withEndAction {
+                    canvas.rotation = 0f
+                }
+                .start()
+        }
+
+        findViewById<Button>(R.id.btnTimeline).setOnClickListener {
+            Toast.makeText(
+                this,
+                "Timeline Editor अगली स्टेज में बनेगा",
+                Toast.LENGTH_SHORT
+            ).show()
+        }
+
+        findViewById<Button>(R.id.btnPreviewMotion).setOnClickListener {
+            canvas.animate().cancel()
+            canvas.translationX = 0f
+            canvas.translationY = 0f
+            canvas.scaleX = 1f
+            canvas.scaleY = 1f
+            canvas.rotation = 0f
+
+            canvas.animate()
+                .translationX(70f)
+                .scaleX(1.3f)
+                .scaleY(1.3f)
+                .rotation(10f)
+                .setDuration(2500)
+                .withEndAction {
+                    canvas.animate()
+                        .translationX(0f)
+                        .scaleX(1f)
+                        .scaleY(1f)
+                        .rotation(0f)
+                        .setDuration(1500)
+                        .start()
+                }
+                .start()
+        }
+
+        findViewById<Button>(R.id.btnExportMotion).setOnClickListener {
+            Toast.makeText(
+                this,
+                "MP4 Video Export Engine अभी बनाना बाकी है",
+                Toast.LENGTH_LONG
+            ).show()
+        }
     }
 }
+
 
 class PhotoActivity : AppCompatActivity() {
 
