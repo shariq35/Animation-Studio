@@ -10,6 +10,30 @@
         android:theme="@style/Theme.AnimationStudio">
 
         <activity
+            android:name=".TemplatesActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ThreeDActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".MotionActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".PhotoActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".TextActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".VideosActivity"
+            android:exported="false" />
+
+        <activity
             android:name=".MainActivity"
             android:exported="true">
 
